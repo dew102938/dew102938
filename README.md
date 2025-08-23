@@ -69,5 +69,5 @@ Java로 작성한 영화관 Pos 프로그램
   - 회원 목록 출력
   - 전체 매출 확인
 
-#### 실행화면: [MoviePos.mp4](./Movie_Pos/MoviePos.mp4)
+#### 실행화면: [MoviePos.gif](./Movie_Pos/MoviePos.gif)
 
