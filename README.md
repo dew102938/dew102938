@@ -50,11 +50,24 @@ Unity로 만든 2D 게임으로 스테이지 1을 담당헀다.
 ---
 
 ### Movie Pos (자바프로그래밍 기말고사 프로젝트)
-Java로 작성한 Pos 프로그램
+Java로 작성한 영화관 Pos 프로그램
 
-#### 파일: [Movie Pos](./Movie_Pos)
+#### 파일
+- 프로그램 파일: [Movie Pos](./Movie_Pos)
+- 설계 및 구현 문서: [MoviePos.pdf](./Movie_Pos/MoviePos.pdf)
 
-#### 설계 및 구현 문서: [MoviePos.pdf]()
+#### 기능
+- 손님용
+  - 로그인, 회원가입
+  - 매점 상품 계산
+  - 영화 예매
+  - 영화 리뷰 작성, 출력
+  - 영수증 출력
+- 관리자용
+  - 매점 제품 등록
+  - 영화 등록
+  - 회원 목록 출력
+  - 전체 매출 확인
 
-#### 실행화면
+#### 실행화면: [MoviePos.gif](./Movie_Pos/MoviePos.gif)
 
