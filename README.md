@@ -53,7 +53,7 @@ Unity로 만든 2D 게임으로 스테이지 1을 담당헀다.
 Java로 작성한 영화관 Pos 프로그램
 
 #### 파일
-- 프로그램 파일: [Movie Pos](./Movie_Pos./code)
+- 프로그램 파일: [Movie Pos](./Movie_Pos/code)
 - 설계 및 구현 문서: [MoviePos.pdf](./Movie_Pos/MoviePos.pdf)
 
 #### 기능
