@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>오늘도 카페</title>
+
+    <!-- 부트스트랩 cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+
+    <!-- 구글 폰트 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@200..900&display=swap" rel="stylesheet">
+
+    <!-- css스타일 파일 -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- 도메인 주소: https://everyday-cafe.netlify.app/ -->
+</head>
+
+<body>
+
+
+    <!-- 네비게이션 영역 시작 -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+        <div class="container-fluid">
+
+            <!-- 네비게이션 메뉴 토글 -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menubar"
+                aria-controls="menubar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- 카페이름 -->
+            <a class="navbar-brand position-absolute start-50 translate-middle-x cafe-name" href="index.html">오늘도 카페</a>
+
+            <!-- 메뉴들 -->
+            <div class="collapse navbar-collapse" id="menubar">
+                <ul class="navbar-nav ms-auto mb-2 mb-md-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">홈</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">메뉴
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="menu-drink.html">음료</a></li>
+                            <li><a class="dropdown-item" href="menu-dessert.html">디저트</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="order.html">주문</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="review.html">리뷰</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- 네비게이션 영역 끝 -->
+
+
+    <!-- 메인 섹션 시작 -->
+    <main class="home-bg text-center text-white">
+        <div class="container">
+            <!-- 원두 섹션 시작 -->
+            <section>
+                <div class="row">
+                    <div class="col-12 col-md-4">
+                        <img src="images/coffeeBean1.jpg" alt="원두1" class="coffeeBean-img" data-bs-toggle="modal"
+                            data-bs-target="#beanModal1">
+                        <h4 class="fw-bold mt-3">에티오피아 예가체프</h4>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <img src="images/coffeeBean2.jpg" alt="원두2" class="coffeeBean-img" data-bs-toggle="modal"
+                            data-bs-target="#beanModal2">
+                        <h4 class="fw-bold mt-3">콜롬비아 수프리모</h4>
+                    </div>
+
+                    <div class="col-12 col-md-4">
+                        <img src="images/coffeeBean3.jpg" alt="원두3" class="coffeeBean-img" data-bs-toggle="modal"
+                            data-bs-target="#beanModal3">
+                        <h4 class="fw-bold mt-3">케냐 AA</h4>
+                    </div>
+                </div>
+            </section>
+        </div>
+        <!-- 원두 섹션 끝 -->
+
+        <hr>
+
+        <!-- 구글맵 섹션 시작 -->
+        <section class="map-container">
+            <h4 class="fw-bold">매장 위치</h4>
+            <P>서울특별시 중구 세종대로 110</P>
+            <div class="google-map ratio ratio-16x9">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d512.6596383748873!2d126.97800544336032!3d37.56644707032367!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca2f2831952f3%3A0x7c432ea789930dc8!2z7ISc7Jq47Yq567OE7IucIOykkeq1rCDshLjsooXrjIDroZwgMTEw!5e0!3m2!1sko!2skr!4v1765372557074!5m2!1sko!2skr"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+        <!-- 구글맵 섹션 끝 -->
+
+    </main>
+    <!-- 메인 섹션 끝 -->
+
+
+    <!-- 풋터 영역 시작 -->
+    <footer class="text-white text-center py-3">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-4">
+                    <h5 class="fw-bold my-3">소셜미디어</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="https://www.instagram.com/" class="link-light text-decoration-none"
+                                target="_blank">인스타그램</a></li>
+                        <li><a href="https://www.naver.com/" class="link-light text-decoration-none" target="_blank">네이버
+                                예약</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h5 class="fw-bold my-3">오늘도 카페</h5>
+                    <p>오늘도 카페에 들려서 여유를 즐기고 가세요<br>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit, cumque
+                        Lorem ipsum dolor sit amet.
+                    </p>
+                </div>
+
+                <div class="col-md-4">
+                    <h5 class="fw-bold my-3">바로가기</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="link-light text-decoration-none">홈</a></li>
+                        <li class="d-inline ms-2 me-3">
+                            <a href="menu-drink.html" class="link-light text-decoration-none">음료</a>
+                        </li>
+                        <li class="d-inline">
+                            <a href="menu-dessert.html" class="link-light text-decoration-none">디저트</a>
+                        </li>
+                        <li><a href="order.html" class="link-light text-decoration-none">주문</a></li>
+                        <li><a href="review.html" class="link-light text-decoration-none">리뷰</a></li>
+                    </ul>
+                </div>
+
+            </div>
+            <p class="my-3">수업 프로젝트용 페이지입니다</p>
+        </div>
+    </footer>
+    <!-- 풋터 영역 끝 -->
+
+
+    <!-- 원두 모달 시작 -->
+    <div class="modal" id="beanModal1" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">에티오피아 예가체프</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <p class="fw-bold">원산지</p>
+                    <p>에티오피아</p>
+                    <hr>
+                    <p class="fw-bold">추출 방식</p>
+                    <p>Lorem, ipsum dolor</p>
+                    <hr>
+                    <p>에티오피아의 고산지에서 재배된 원두로, 워시드 프로세싱 특유의 가공으로 깔끔한 뒷맛이 느껴집니다 꽃과 과일의 향이 은은하게 퍼지는 것이 특징입니다</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="beanModal2" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">콜롬비아 수프리모</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <p class="fw-bold">원산지</p>
+                    <p>콜롬비아</p>
+                    <hr>
+                    <p class="fw-bold">추출 방식</p>
+                    <p>dolor sit</p>
+                    <hr>
+                    <p>균형 잡힌 산도와 단맛 그리고 탄탄한 바디감을 지닌 원두로, 초콜릿·견과류·과일 향이 풍부하게 느껴집니다</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="beanModal3" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">케냐 AA</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <p class="fw-bold">원산지</p>
+                    <p>케냐</p>
+                    <hr>
+                    <p class="fw-bold">추출 방식</p>
+                    <p>consectetur adipisicing</p>
+                    <hr>
+                    <p>케냐에서 생산되는 최고 품질의 원두로, 복합적인 향미와 높은 산도가 특징입니다</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- 원두 모달 끝 -->
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

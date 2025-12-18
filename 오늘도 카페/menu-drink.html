@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>오늘도 카페</title>
+
+    <!-- 부트스트랩 cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+
+    <!-- 구글 폰트 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@200..900&display=swap" rel="stylesheet">
+
+    <!-- css스타일 파일 -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+
+    <!-- 네비게이션 영역 시작 -->
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+        <div class="container-fluid">
+
+            <!-- 네비게이션 메뉴 토글 -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menubar"
+                aria-controls="menubar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- 카페이름 -->
+            <a class="navbar-brand position-absolute start-50 translate-middle-x cafe-name" href="index.html">오늘도 카페</a>
+
+            <!-- 메뉴들 -->
+            <div class="collapse navbar-collapse" id="menubar">
+                <ul class="navbar-nav ms-auto mb-2 mb-md-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">홈</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" aria-current="page" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">메뉴
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="menu-drink.html">음료</a></li>
+                            <li><a class="dropdown-item" href="menu-dessert.html">디저트</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="order.html">주문</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="review.html">리뷰</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- 네비게이션 영역 끝 -->
+
+
+    <!-- 메인 섹션 시작 -->
+    <main>
+        <!-- 캐러셀 시작 -->
+        <div id="menuSlide" class="carousel slide carousel-dark" data-bs-interval="false">
+            <!-- 음료 메뉴 설명 영역 시작 -->
+            <div class="carousel-inner">
+                <!-- 음료 1 -->
+                <div class="carousel-item active">
+                    <div class="row align-items-center">
+                        <div class="col-md-7 text-center">
+                            <img src="images/drink1.jpg" alt="drink1">
+                            <h4 class="fw-bold">아메리카노</h4>
+                        </div>
+
+                        <div class="menu-info col-md-5">
+                            <p>elit. Non, inventore Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos rerum
+                                reprehenderit ratione, saepe sit et.</p>
+                            <p class="fw-bold">ice / hot</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 음료 2 -->
+                <div class="carousel-item">
+                    <div class="row align-items-center">
+                        <div class="col-md-7 text-center">
+                            <img src="images/drink2.jpg" alt="drink2">
+                            <h4 class="fw-bold">에스프레소</h4>
+                        </div>
+
+                        <div class="menu-info col-md-5">
+                            <p> dolor sit amet consectetur adipisicing elit. Non, inventor Lorem ipsum dolor sit amet
+                                consectetur.</p>
+                            <p class="fw-bold">only hot</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 음료 3 -->
+                <div class="carousel-item">
+                    <div class="row align-items-center">
+                        <div class="col-md-7 text-center">
+                            <img src="images/drink3.jpg" alt="drink3">
+                            <h4 class="fw-bold">허브커피</h4>
+                        </div>
+
+                        <div class="menu-info col-md-5">
+                            <p class="fw-bold">Signature Menu</p>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente expedita labore atque
+                                hic eos.</p>
+                            <p class="fw-bold">ice / hot</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 음료 4 -->
+                <div class="carousel-item">
+                    <div class="row align-items-center">
+                        <div class="col-md-7 text-center">
+                            <img src="images/drink4.jpg" alt="drink4">
+                            <h4 class="fw-bold">자몽티</h4>
+                        </div>
+
+                        <div class="menu-info col-md-5">
+                            <p>ng el Lorem ipsum dolor sit amet.it. Non, inventore Lorem ipsum dolor sit amet.</p>
+                            <p class="fw-bold">ice / hot</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- 음료 5 -->
+                <div class="carousel-item">
+                    <div class="row align-items-center">
+                        <div class="col-md-7 text-center">
+                            <img src="images/drink5.jpg" alt="drink5">
+                            <h4 class="fw-bold">계피커피</h4>
+                        </div>
+
+                        <div class="menu-info col-md-5">
+                            <p class="fw-bold">Signature Menu</p>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Non, inventore</p>
+                            <p class="fw-bold">only hot</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- 음료 메뉴 설명 영역 끝 -->
+
+            <!-- 좌우 이동 버튼 -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#menuSlide" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#menuSlide" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <!-- 캐러셀 끝 -->
+    </main>
+    <!-- 메인 섹션 끝 -->
+
+
+    <!-- 풋터 영역 시작 -->
+    <footer class="text-white text-center py-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5 class="fw-bold my-3">소셜미디어</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="https://www.instagram.com/" class="link-light text-decoration-none"
+                                target="_blank">인스타그램</a></li>
+                        <li><a href="https://www.naver.com/" class="link-light text-decoration-none" target="_blank">네이버
+                                예약</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h5 class="fw-bold my-3">오늘도 카페</h5>
+                    <p>오늘도 카페에 들려서 여유를 즐기고 가세요<br>Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit, cumque
+                        Lorem ipsum dolor sit amet.
+                    </p>
+                </div>
+
+                <div class="col-md-4">
+                    <h5 class="fw-bold my-3">바로가기</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="link-light text-decoration-none">홈</a></li>
+                        <li class="d-inline ms-2 me-3">
+                            <a href="menu-drink.html" class="link-light text-decoration-none">음료</a>
+                        </li>
+                        <li class="d-inline">
+                            <a href="menu-dessert.html" class="link-light text-decoration-none">디저트</a>
+                        </li>
+                        <li><a href="order.html" class="link-light text-decoration-none">주문</a></li>
+                        <li><a href="review.html" class="link-light text-decoration-none">리뷰</a></li>
+                    </ul>
+                </div>
+
+            </div>
+            <p class="my-3">수업 프로젝트용 페이지입니다</p>
+        </div>
+    </footer>
+    <!-- 풋터 영역 끝 -->
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
